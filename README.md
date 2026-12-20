@@ -1,6 +1,6 @@
 # k-nn-scheduler
 
-K1720 · 学习率计划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1720 · 学习率计划 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 线性预热 + 余弦退火（Warmup + Cosine Annealing）学习率计划器，保证学习率严格位于 [min_lr, max_lr]。
 
@@ -11,7 +11,7 @@ K1720 · 学习率计划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import nn_scheduler;`：
 
 ```sh
-k add kense-labs/k-nn-scheduler --version "^0.1.0"
+k add kense-labs/k-nn-scheduler --version "^0.1.1"
 k lock
 k audit
 ```

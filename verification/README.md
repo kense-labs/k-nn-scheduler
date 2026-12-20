@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `6e9590e247ffc2b91cbea8aa79ac371a202131c6`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `03ada8db531c9aab0f04f63f004e3dcd7f3c8f06`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为线性预热 + 余弦退火（Warmup + Cosine Annealing）学习率计划器，保证学习率严格位于 [min_lr, max_lr]。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 15 个，为假的有 9 个。
 - 输入边界为当前训练步数、预热步数与总步数配置共 24 组状态。
