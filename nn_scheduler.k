@@ -2,7 +2,7 @@ namespace nn_scheduler;
 
 import std;
 import math;
-import .internal.core;
+import .internal.nn_scheduler_core;
 
 struct LrOut {
     ok:        bool = false,
@@ -33,5 +33,5 @@ fn next_rate(step: i64, warmup: i64, total_steps: i64, min_lr: f64, max_lr: f64)
         return LrOut { ok: true, rc: 0, lr: max_lr, in_warmup: false };
     }
     let progress = ((step - warmup) * 1.0) / (decay_len * 1.0);
-    return LrOut { ok: true, rc: 0, lr: core::cosine_interp(min_lr, max_lr, progress), in_warmup: false };
+    return LrOut { ok: true, rc: 0, lr: nn_scheduler_core::cosine_interp(min_lr, max_lr, progress), in_warmup: false };
 }
