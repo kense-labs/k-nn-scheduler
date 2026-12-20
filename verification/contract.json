@@ -1,0 +1,8 @@
+{
+  "scope": "线性预热 + 余弦退火（Warmup + Cosine Annealing）学习率计划器，保证学习率严格位于 [min_lr, max_lr]。",
+  "domain": "当前训练步数、预热步数与总步数配置共 24 组状态。",
+  "mutant": [
+    "    if step < 0 || total_steps < 1 || warmup < 0 || warmup > total_steps || min_lr < 0.0 || max_lr <= min_lr {",
+    "    if step < 0 || total_steps < 1 || warmup < 0 || warmup >= total_steps || min_lr < 0.0 || max_lr <= min_lr {"
+  ]
+}
