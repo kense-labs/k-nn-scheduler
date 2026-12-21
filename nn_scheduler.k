@@ -11,12 +11,12 @@ struct LrOut {
     in_warmup: bool = false,
 }
 
-fn scheduler_diagnostic(rc: i64) -> const u8[:] {
+inline fn scheduler_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid step, warmup, total_steps, or lr bounds";
 }
 
-fn next_rate(step: i64, warmup: i64, total_steps: i64, min_lr: f64, max_lr: f64) -> LrOut {
+inline fn next_rate(step: i64, warmup: i64, total_steps: i64, min_lr: f64, max_lr: f64) -> LrOut {
     if step < 0 || total_steps < 1 || warmup < 0 || warmup > total_steps || min_lr < 0.0 || max_lr <= min_lr {
         return LrOut { ok: false, rc: 1, .. };
     }
